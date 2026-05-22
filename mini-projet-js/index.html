@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Réservation Hôtel</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="box">
+      <h1>Bienvenue</h1>
+      <p>Choisissez votre type :</p>
+      <button class="choiceBtn" onclick="showClient()">Client</button>
+
+      <button class="choiceBtn" onclick="showHotelier()">Hôtelier</button>
+
+      <!-- CLIENT LOGIN -->
+
+      <div id="clientLogin" class="hidden">
+        <h2>Connexion Client</h2>
+
+        <input type="email" id="gmail" placeholder="Entrer votre Gmail">
+        <input type="password" id="password" placeholder="Mot de passe">
+        <p class="mt-3 text-center">Pas encore inscrit ?
+         <a href="registrer.html">Créer un compte</a></p>
+
+
+        <button onclick="clientLogin()">Se connecter</button>
+      </div>
+
+      <!-- HOTELIER LOGIN -->
+      <div id="hotelierLogin" class="hidden">
+        <h2>Connexion Hôtelier</h2>
+
+        <input type="text" id="codeHotelier" placeholder="Code spécifique">
+        <input type="text" id="nomHotelier" placeholder="Nom et prénom">
+        <p class="mt-3 text-center">Pas encore inscrit ? <a href="registrer.html">Créer un compte</a></p>
+
+        <button onclick="hotelierLogin()">Valider</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulaire Hôtelier</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Connexion</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact us</a></li>
+      </ul>
+    </div>
+
+<div class="form-container">
+
+  <form>
+
+    <input type="text" id="cin" placeholder="Carte Nationale EX123456" required>
+
+    <select id="categorie">
+      <option value="300">Simple - 300 DH</option>
+      <option value="600">Double - 600 DH</option>
+      <option value="1000">Suite - 1000 DH</option>
+    </select>
+
+    <input type="number" id="jours" placeholder="Nombre de jours" required>
+
+    <button type="button" onclick="calculer()">Calculer</button>
+
+    <h2 id="prixFinal">Prix Final : 0 DH</h2>
+    <select id="listeReservations" size="5" onchange="afficherReservation()"></select>
+
+  </form>
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
+
+
+

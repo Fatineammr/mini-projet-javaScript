@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Réservation Client</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav ms-auto">
+      <li class="nav-item"><a class="nav-link" href="index.html">Connexion</a></li>
+      <li class="nav-item"><a class="nav-link" href="contact.html">Contact us</a></li>
+    </ul>
+  </div>
+
+
+  <div class="form-container">
+
+    <form>
+
+      <input type="text" placeholder="Nom" required>
+      <input type="text" placeholder="Prénom" required>
+      <input type="tel" id="telephone" placeholder="Téléphone" required>
+      <input type="text" placeholder="Adresse" required>
+
+      <h3>Choisir un Hôtel</h3>
+
+      <div class="hotel">
+        <img src="image1.avif" alt="">
+        <p>Hôtel Royal - Marrakech</p>
+        <input type="radio" name="hotel">
+      </div>
+
+      <div class="hotel">
+        <img src="image2.avif" alt="">
+        <p>Hôtel Royal - Casablanca</p>
+        <input type="radio" name="hotel">
+      </div>
+
+      <div class="hotel">
+        <img src="image3.avif" alt="">
+        <p>Hôtel Royal - Rabat</p>
+        <input type="radio" name="hotel">
+      </div>
+
+      <h3>Type de Chambre</h3>
+
+      <select id="roomType">
+        <option value="300">Simple - 300 DH</option>
+        <option value="600">Double - 600 DH</option>
+        <option value="1000">Suite - 1000 DH</option>
+      </select>
+
+      <div class="btns">
+        <button type="submit" onclick="reserver(event)">
+          Réserver
+        </button>
+
+          <button type="button" onclick="annulerReservation()">
+            Annuler
+          </button>
+      </div>
+    </form>
+  </div>
+  <script src="index.js"></script>
+
+
+</body>
+
+</html>
